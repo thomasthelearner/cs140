@@ -16,7 +16,7 @@ nav {
     display: flex;
     justify-content: space-around;
     flex-wrap: wrap;
-    background-color:antiquewhite
+    background-color:antiquewhite;
 }
 
 nav a {
@@ -28,14 +28,23 @@ nav a {
     color: black;
 }
 
+nav a:hover {
+    background-color: white;
+    text-decoration: underline;
+}
+
 .mainrow {
-    display: grid;
-    grid-template-columns: 1fr 4fr;
-    gap: 15px;
+    display: flex;
+    gap: 10px;
 }
 
 .sidebar {
     background-color:aliceblue;
+    width: 25%;
+}
+
+main {
+    width: 75%;
 }
 
 figure {
@@ -66,10 +75,32 @@ figcaption a {
     flex-wrap: wrap;
 }
 
-@media ONLY screen AND (max-width: 768px) {
+@media ONLY screen AND (max-width: 600px) {
     .mainrow {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    figure {
+        width: 95%;
+    }
+
+    nav {
         flex-direction: column;
     }
+
+    nav a {
+        border-bottom: 1px solid black;
+    }
+}
 
 @media print {
     nav {

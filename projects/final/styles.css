@@ -1,0 +1,190 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #362b23;
+  background: #faf7ef;
+  margin: 0;
+}
+
+a {
+  color: #52633d;
+}
+
+a:hover {
+  color: #854b2f;
+}
+
+.site-header {
+  background: #efe6d6;
+  border-bottom: 1px solid #d9c9b3;
+}
+
+.header-inner,
+main,
+.footer-inner {
+  width: min(800px, 92%);
+  margin: auto;
+}
+
+.brand {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 0;
+  padding: 1rem 0 0.5rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  display: block;
+  color: #362b23;
+  padding: 0.5rem 0;
+  text-decoration: none;
+}
+
+.hero-figure {
+  margin: 0;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-size: 1.6em;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 0 2rem;
+}
+
+.section {
+  padding: 1rem 0;
+  border-top: 1px solid #dfd5c7;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+}
+
+.card {
+  flex: 1;
+  padding: 1.25rem;
+  background: #fffdf9;
+  border: 1px solid #e3d8c9;
+  border-radius: 5px;
+  box-shadow: 0 2px 7px rgba(54, 43, 35, 0.06);
+}
+
+.button {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  background: #536343;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.button:hover {
+  background: #37472d;
+  color: white;
+}
+
+footer {
+  background: #384733;
+  color: white;
+  padding: 0.5rem 0;
+}
+
+caption {
+  caption-side: bottom;
+  padding-top: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: white;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  text-align: left;
+  border: 1px solid #cfc3b3;
+}
+
+th {
+  background: #eee5d7;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem;
+  font: inherit;
+  color: #362b23;
+  background: #fffdf9;
+  border: 1px solid #cfc3b3;
+  border-radius: 4px;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #435a2d;
+  outline-offset: 2px;
+}
+
+button.button {
+  border: 0;
+  font: inherit;
+}
+
+.bread-img {
+  width: 100%;
+}
+
+.bread-figure {
+  margin: 0;
+}

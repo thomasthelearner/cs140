@@ -1,33 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Final Proposal</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | The Mama's Loaf</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
     <header>
-        <h1>Final Proposal</h1>
+      <div class="site-header">
+        <div class="header-inner">
+          <p class="brand">The Mama's Loaf</p>
+          <nav>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="sourdough.html">Understanding Sourdough</a></li>
+              <li><a href="baking.html">How We Bake</a></li>
+              <li><a href="bread-care.html">Bread Care & FAQ</a></li>
+              <li><a href="story.html">Our Story & Contact</a></li>
+              <li><a href="our-bread.html">Our Bread</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
     </header>
     <main>
-        <ol>
-            <li><b>The title and topic of your site.</b> <i> (I choose to create a website about my wife's business, which is The Mama's Loaf. My wife's business is about making homemade sourdough bread.)</i></li>
-            <li> <b>A brief paragraph about why you choose this topic.</b> <i> (Personally, I chose this topic because I want to support my wife's business and help her reach a wider audience, where will increase our sales. Additionally, I promised her that I would help her to build her online website.)</i></li>
-            <li><b>List out the content you will have on the home page and each of the five pages (one will have a table).</b><i> (Every page will share the same nav menu, footer, colors, and typography.</i>
-                <ul><i>
-                    <li>Home page: Welcome message; a large image of the bread; gallary of the bread; three featured items; a short introduction of the baker; and links to the menu and order inquiry form</li>
-                    <li>Our Bread: Menu; Photo; Description of each type of bread (size, ingredients, price); Health benefits.</li>
-                    <li>Our Story: Story about my wife startup and the journey of The Mama's Loaf.</li>
-                    <li>How we bake: a simple overview of the baking process, including the steps and techniques used: maintaining the starter, mixing, folding, fermenting, shaping, and baking.</li>
-                    <li>Bread Care & FAQ: Tips for storing and maintaining the bread; frequently asked questions about the bread and the business.</li>
-                    <li>Order Inquiry Form & Contact: A form for customers to fill out to inquire about placing an order, including fields for name, email, phone number, type of bread, quantity, and any special requests.)</li>
-                </i></ul>
-            </li>
-            <li><b>What fields (or information you will collect) will you put into your form? What data will go on your table?</b><i> (Full Name; Email; Phone Number; Bread Selection; Quantity; Preferred pickup-date choice; Questions or special requests. About the table: the data will be bread menu & pricing in Our Bread page.)</i></li>
-            <li><b>How will you collect information/images/content for your site? You need at least 5 references on your site, list out at least 2 of references you plan on using.</b><i> (My references will include my wife's personal photos and the bread itself, as well as images from the internet that are free to use. Also, some articles and blog posts about sourdough bread will be used for health benefits content. Customer reviews will also be included from my wife's captures. Finally, the social media accounts of The Mama's Loaf will be utilized to gather user-generated content and testimonials.)</i></li>
-            <li><b>I will design and code my final project myself. I will not use AI to generate my HTML, CSS, or content. If AI writes any of my JavaScript, I will label it with a comment saying it is AI-generated. After completing my own work, I may optionally make an AI-enhanced copy in a separate folder, and I understand that my original, non-AI version is the one that is graded.</b></li>
-        </ol>
+      <section class="hero">
+        <figure class="hero-figure">
+          <img
+            class="hero-image"
+            src="images/img1.png"
+            alt="sourdough plain loaves"
+          />
+          <figcaption>
+            Sourdough Plain Loaves - The Mama's Loaf &copy;
+          </figcaption>
+        </figure>
+        <div>
+          <h1>A little time, flour and curiosity</h1>
+          <p>
+            Welcome to The Mama’s Loaf, a place to learn about homemade
+            sourdough and the person behind the bread. This website was inspired
+            by my wife’s interest in baking and her journey as a home baker.
+          </p>
+          <p>
+            Here, you can explore what sourdough starter is, learn about the
+            steps involved in making a loaf, and find tips for caring for your
+            bread.
+          </p>
+          <a class="button" href="sourdough.html">Explore Sourdough</a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Explore the basics</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>What is Sourdough?</h3>
+            <p>
+              Sourdough begins with a starter: a mixture of flour and water in
+              which yeast and bacteria grow. The starter is maintained over time
+              and used when making bread. Different bakers may follow different
+              methods for feeding their starter and preparing their dough.
+            </p>
+            <p>
+              There is more to discover about the process, from maintaining a
+              starter to shaping and baking a loaf.
+            </p>
+            <p>
+              <a
+                href="https://extension.sdstate.edu/sourdough-starters"
+                target="_blank"
+                >Source to read: South Dakota State University Extension —
+                Sourdough Starters</a
+              >
+            </p>
+            <a href="sourdough.html">Learn More</a>
+          </article>
+          <article class="card">
+            <h3>How We Bake</h3>
+            <p>
+              Follow the steps involved in making a loaf, from preparing the
+              starter to mixing, shaping, and baking the dough.
+            </p>
+            <a href="baking.html">See the process</a>
+          </article>
+          <article class="card">
+            <h3>Bread Care</h3>
+            <p>
+              Find information about storing bread and explore answers to common
+              questions about sourdough.
+            </p>
+            <a href="bread-care.html">How to care your bread</a>
+            <!-- <div class="space"></div> -->
+          </article>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Meet The Baker</h2>
+        <p>
+          Linh, a passionate baker with a love for homemade sourdough bread,
+          embarked on a journey of baking upon her arrival in the United States.
+          There, she discovered the delightful taste of freshly baked sourdough,
+          which ignited her passion for baking.
+        </p>
+        <p>
+          Through this website, we hope to share her experience and introduce
+          visitors to the process behind a homemade loaf.
+        </p>
+        <a href="story.html">Read the story</a>
+      </section>
     </main>
-    <footer></footer>
-</body>
+    <footer>
+      <div class="footer-inner">
+        <p>&copy; 2026 The Mama's Loaf. All rights reserved.</p>
+        <p>
+          <strong>AI Disclosure:</strong> I used ChatGPT to brainstorm the
+          website’s layout, design, and content, and to find reference sources
+          for further reading and research. I also asked ChatGPT for help
+          aligning parts of the navigation bar with the rest of the page and
+          explaining concepts such as rem and em. ChatGPT helped me improve the
+          grammar and wording across all pages to make the writing more
+          professional.
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>

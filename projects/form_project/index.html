@@ -11,7 +11,7 @@
         <h1>Sign up</h1>
     </header>
     <main>
-        <form action="formprocessing.html" method="post">
+        <form action="formprocessing.html" method="post" id="myForm">
             <fieldset>
                 <legend>Sign Up Form</legend>
                 <div class="form-row">
@@ -64,9 +64,46 @@
                 </div>
             </fieldset>
         </form>
+        <h2>Q&A</h2>
+        <ol>
+            <li>What is JavaScript? How did it get its name? <i>(Originally called LiveScript, but renamed to JavaScript to capitalize on the popularity of Java)</i></li>
+            <li>What are the two ways you can run JavaScript? <i>(In the browser and in Node.js)</i></li>
+        </ol>
     </main>
     <footer>
         <p>&copy; 2026 Tom's Form Website. All rights reserved.</p>
     </footer>
+    <script>
+        document.getElementById("myForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            alert("Form submitted!");
+
+            const fullname = document.getElementById("personname").value;
+            const username = document.getElementById("username").value;
+            const email = document.getElementById("email").value;
+            const bdate = document.getElementById("bdate").value;
+            const password = document.getElementById("password").value;
+
+            if (!fullname || !username || !email || !bdate || !password) {
+                alert("Please fill in all required fields.");
+                return;
+            }
+
+            if (!bdate || bdate<18) {
+                alert("You need to be 18")
+                return;
+            }
+
+            const formData = {
+                name:fullname,
+                username:username,
+                email:email,
+                bdate:bdate,
+                password:password
+            };
+
+            console.log(formData);
+        });
+    </script>
 </body>
 </html>
