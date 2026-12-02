@@ -188,3 +188,29 @@ button.button {
 .bread-figure {
   margin: 0;
 }
+
+@media (max-width: 700px) {
+  nav ul,
+  .hero,
+  .cards {
+    flex-direction: column;
+  }
+
+  nav a {
+    padding: 0.9rem 1rem;
+    background: #f8f4ed;
+  }
+
+  .table-wrap {
+    width: 100%;
+  }
+
+  .table-wrap table {
+    table-layout: fixed;
+  }
+
+  .table-wrap th,
+  .table-wrap td {
+    padding: 0.5rem;
+  }
+}
